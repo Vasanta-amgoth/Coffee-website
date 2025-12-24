@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/css/menu.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+      
+
+  <header>
+    <div class="container">
+        <div class="logo">
+            <img src="/static/image/logo.png" alt="coffee logo">
+        </div>
+        <div class="text">
+          <h1>Drift & Sip</h1>
+            <span class="subtitle">Sip , Savor , Love</span>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="blog.html">Community</a></li>
+                <li> <div class="shopping">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="quantity">0</span>
+                </div></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <!-- Welcome Message -->
+    <div class="welcome-section">
+        <div class="welcome-line"></div>
+        <div class="welcome-message">
+            <h2>Welcome to Our Menu</h2>
+            <p>Discover our carefully crafted selection of coffees, desserts, and more. Each item is prepared with passion and the finest ingredients.</p>
+        </div>
+        <div class="welcome-line"></div>
+    </div>
+
+
+
+      <!-- Image Slider -->
+   <div class="image-slider-container">
+    <div class="image-slider">
+      <div class="slides" id="slides">
+        <div class="slide">
+          <img src="/static/image/i1.jpg" alt="Coffee & Espresso Bar">
+          <div class="caption">Coffee & Espresso Bar</div>
+        </div>
+        <div class="slide">
+          <img src="/static/image/i2.jpg" alt="Desserts & Sweets">
+          <div class="caption">Desserts & Sweets</div>
+        </div>
+        <div class="slide">
+          <img src="/static/image/i3.jpg" alt="Snacks & Light Bites">
+          <div class="caption">Snacks & Light Bites</div>
+        </div>
+        <div class="slide">
+          <img src="/static/image/i4.jpg" alt="Beverages (Non-Coffee)">
+          <div class="caption">Beverages (Non-Coffee)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+     <!--filter section-->
+     <div class="container-filter">
+        <div class="filter-buttons">
+          <!-- Show All Button -->
+          <button class="filter-btn" data-category="all" id="all">
+            <img src="/static/image/star.png" alt="All">
+          </button>
+
+          <button class="filter-btn" data-category="coffee" id="cup">
+            <img src="/static/image/coffee-cup.png" alt="Coffee">
+          </button>
+
+          <button class="filter-btn" data-category="dessert">
+            <img src="/static/image/dessert.png" alt="Desserts">
+          </button>
+
+          <button class="filter-btn" data-category="snack">
+            <img src="/static/image/snack.png" alt="Snacks">
+          </button>
+
+          <button class="filter-btn" data-category="beverage">
+            <img src="/static/image/cola.png" alt="Beverages">
+          </button>
+        </div>
+      </div>  
+
+
+
+
+
+ <!-- menu section -->
+ <div class="menu" class="list">
+
+    <!-- Coffee & Espresso Bar -->
+    <div class="menu-card" data-category="coffee" data-id="1">
+      <img src="/static/image/espresso.jpeg" alt="Espresso">
+      <div class="menu-details">
+        <h4>Espresso</h4>
+        <p>A strong and concentrated coffee shot.</p>
+        <div class="price">Rs. 250</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="coffee" data-id="2">
+      <img src="/static/image/cappuccino.jpg" alt="Cappuccino">
+      <div class="menu-details">
+        <h4>Cappuccino</h4>
+        <p>Espresso with steamed milk and foamed milk topping.</p>
+        <div class="price">Rs. 240</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="coffee" data-id="3">
+      <img src="/static/image/latte.jpg" alt="Latte">
+      <div class="menu-details">
+        <h4>Latte</h4>
+        <p>Creamy milk and espresso, often flavored (e.g., vanilla, caramel).</p>
+        <div class="price">Rs. 280</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="coffee" data-id="4">
+      <img src="/static/image/mocha-latte.jpg" alt="Mocha">
+      <div class="menu-details">
+        <h4>Mocha</h4>
+        <p>Chocolate-flavored latte.</p>
+        <div class="price">Rs. 220</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="coffee" data-id="5">
+      <img src="/static/image/americano.webp" alt="Americano">
+      <div class="menu-details">
+        <h4>Americano</h4>
+        <p>Espresso diluted with hot water.</p>
+        <div class="price">Rs. 240</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <!-- Desserts & Sweets -->
+    <div class="menu-card" data-category="dessert" data-id="6">
+      <img src="/static/image/chocolate.jpg" alt="Chocolate Cake">
+      <div class="menu-details">
+        <h4>Chocolate Cake</h4>
+        <p>Classic and rich dessert.</p>
+        <div class="price">Rs. 230</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="dessert" data-id="7">
+      <img src="/static/image/cheesecake.jpg" alt="Cheesecake">
+      <div class="menu-details">
+        <h4>Cheesecake</h4>
+        <p>Creamy cake, often with fruit or chocolate toppings.</p>
+        <div class="price">Rs. 230</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="dessert" data-id="8">
+      <img src="/static/image/donut.webp" alt="Donuts">
+      <div class="menu-details">
+        <h4>Donuts</h4>
+        <p>Fried dough with various glazes and fillings.</p>
+        <div class="price">Rs. 210</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="dessert" data-id="9">
+      <img src="/static/image/cupcakee.jpg" alt="Cupcakes">
+      <div class="menu-details">
+        <h4>Cupcakes</h4>
+        <p>Mini cakes topped with frosting.</p>
+        <div class="price">Rs. 200</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="dessert" data-id="10">
+      <img src="/static/image/tiramisu.avif" alt="Tiramisu">
+      <div class="menu-details">
+        <h4>Tiramisu</h4>
+        <p>Coffee-soaked sponge with mascarpone cream.</p>
+        <div class="price">Rs. 250</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <!-- Snacks & Light Bites -->
+    <div class="menu-card" data-category="snack" data-id="11">
+      <img src="/static/image/sandwich.jpg" alt="Sandwiches">
+      <div class="menu-details">
+        <h4>Sandwiches</h4>
+        <p>Egg, chicken, grilled cheese, etc.</p>
+        <div class="price">Rs. 150</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="snack" data-id="12">
+      <img src="/static/image/pop.webp" alt="Popcorn">
+      <div class="menu-details">
+        <h4>Popcorn</h4>
+        <p>Buttered, cheese-flavored, or caramel.</p>
+        <div class="price">Rs. 120</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="snack" data-id="13">
+      <img src="/static/image/bread.jpg" alt="Garlic Bread">
+      <div class="menu-details">
+        <h4>Garlic Bread</h4>
+        <p>Toasted bread with garlic and butter.</p>
+        <div class="price">Rs. 110</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="snack" data-id="14">
+      <img src="/static/image/quesadilla.jpg" alt="Quesadillas">
+      <div class="menu-details">
+        <h4>Quesadillas</h4>
+        <p>Tortilla filled with cheese and grilled.</p>
+        <div class="price">Rs. 280</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="snack" data-id="15">
+      <img src="/static/image/Crispy-Chicken-WrapsKey.jpg" alt="Chicken Wraps">
+      <div class="menu-details">
+        <h4>Chicken Wraps</h4>
+        <p>Tortillas filled with veggies, meat, or cheese.</p>
+        <div class="price">Rs. 250</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <!-- Beverages (Non-Coffee) -->
+    <div class="menu-card" data-category="beverage" data-id="16">
+      <img src="/static/image/Fruit Smoothies.jpg" alt="Fruit Smoothies">
+      <div class="menu-details">
+        <h4>Fruit Smoothies</h4>
+        <p>Blended fruit with yogurt or juice.</p>
+        <div class="price">Rs. 250</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="beverage" data-id="17">
+      <img src="/static/image/Lemonade.jpg" alt="Lemonade">
+      <div class="menu-details">
+        <h4>Lemonade</h4>
+        <p>Refreshing citrus drink.</p>
+        <div class="price">Rs. 180</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="beverage" data-id="18">
+      <img src="/static/image/Bubble Tea.webp" alt="Bubble Tea">
+      <div class="menu-details">
+        <h4>Bubble Tea</h4>
+        <p>Milk or fruit tea with chewy tapioca pearls.</p>
+        <div class="price">Rs. 270</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="beverage" data-id="19">
+      <img src="/static/image/Iced Tea.jpg" alt="Iced Tea">
+      <div class="menu-details">
+        <h4>Iced Tea</h4>
+        <p>Lemon, peach, or mint-flavored.</p>
+        <div class="price">Rs. 290</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+    <div class="menu-card" data-category="beverage" data-id="20">
+      <img src="/static/image/speciality2.jpg" alt="Matcha Latte">
+      <div class="menu-details">
+        <h4>Matcha Latte</h4>
+        <p>Green tea with milk.</p>
+        <div class="price">Rs. 270</div>
+        <button>Order</button>
+      </div>
+    </div>
+
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="card">
+        <h1>Card</h1>
+        <ul class="listCard">
+        </ul>
+        <div class="checkOut">
+            <div class="total">0</div>
+            <div class="closeShopping">Close</div>
+        </div>
+    </div>
+
+
+
+
+
+<!--Footer-->
+<footer class="footer">
+    <div class="footer-container">
+      
+      <div class="footer-logo">
+        <img src="logoo2 (2).png" alt="Drift & Sip Logo" style="width: 180px ;">
+        <p>Drift & Sip Cafe</p>
+      </div>
+  
+      <div class="footer-links">
+        <h3>Follow us on social media</h3>
+        <ul class="social-media-list">
+          <li>
+            <img src="social.png" alt="Instagram" class="social-icon">
+            Instagram
+          </li>
+          <li>
+            <img src="facebook.png" alt="Facebook" class="social-icon">
+            Facebook
+          </li>
+          <li>
+            <img src="twitter.png" alt="Twitter" class="social-icon">
+            Twitter
+          </li>
+        </ul>
+      </div>
+  
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p>Email: info@driftandsip.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Location: Coffee Street, Barista Lane, India</p>
+      </div>
+  
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; 2025 Drift & Sip. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/static/js/menu.js"></script>
+</body>
+
+</html>

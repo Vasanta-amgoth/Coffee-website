@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customer Comments | IMAJI Coffee</title>
+  <link rel="stylesheet" href="/static/css/comment.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+        <div class="logo">
+            <img src="/static/image/logo.png" alt="coffee logo">
+        </div>
+        <div class="text">
+          <h1>Drift & Sip</h1>
+            <span class="subtitle">Sip , Savor , Love</span>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="blog.html">Community</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div id="path">
+  <button><a href="blog.html">Blogs</a></button>
+  <button><a href="comment.html">Review</a></button>
+</div>
+
+  <main class="comment-section">
+    <h2 style="font-family: Brandon Grotesque Bold; font-size: 40px;">We’d love your feedback ☕</h2>
+
+    <form class="comment-form">
+      <input type="text" placeholder="Your Name" id="name" required>
+      <input type="email" placeholder="Your Email" id="email" required>
+      <textarea placeholder="Your Comment" rows="5" id="comment" required></textarea>
+      <button type="submit">Post Comment</button>
+    </form>
+
+    <section class="previous-comments" id="comment-section">
+      <h3>Comments</h3>
+
+      <div class="comment">
+        <p class="name">Priya Sharma</p>
+        <p >Absolutely love the ambiance and the pour over coffee! A must-visit cafe in town ❤️</p>
+      </div>
+
+      <div class="comment">
+        <p class="name">James Foster</p>
+        <p >Really appreciate the eco-friendly cups and polite staff. Keep it up!</p>
+      </div>
+
+      <div class="comment">
+        <p class="name">Aditi Rao</p>
+        <p >The hazelnut latte is my favorite. Perfect place to study and chill.</p>
+      </div>
+
+    </section>
+  </main>
+
+  <!--Footer-->
+  <footer class="footer">
+    <div class="footer-container">
+      
+      <div class="footer-logo">
+        <img src="/static/image/logo.png" alt="Drift & Sip Logo" style="width: 180px ;">
+        <p>Drift & Sip Cafe</p>
+      </div>
+  
+      <div class="footer-links">
+        <h3>Follow us on social media</h3>
+        <ul class="social-media-list">
+          <li>
+            <img src="/static/image/social.png" alt="Instagram" class="social-icon">
+            Instagram
+          </li>
+          <li>
+            <img src="/static/image/facebook.png" alt="Facebook" class="social-icon">
+            Facebook
+          </li>
+          <li>
+            <img src="/static/image/twitter.png" alt="Twitter" class="social-icon">
+            Twitter
+          </li>
+        </ul>
+      </div>
+  
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p>Email: info@driftandsip.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Location: Coffee Street, Barista Lane, India</p>
+      </div>
+  
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; 2025 Drift & Sip. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="comment.js"></script>
+</body>
+</html>

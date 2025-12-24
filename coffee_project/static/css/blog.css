@@ -1,0 +1,416 @@
+/* ========== Global Styles ========== */
+body {
+  font-family: Arial, Helvetica, sans-serif, Georgia;
+  margin: 0;
+  padding: 0;
+  background-color: #FFE0B5;
+  color: #4e342e;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #543310;
+  padding: 10px;
+  margin: 0%;
+}
+
+.logo img {
+  padding: 10px;
+  width: 155px;
+  height: 100px;
+
+}
+.text {
+  color: #FFE0B5;
+  font-weight: bold;
+  margin-left: 15px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+
+}
+
+.text h1 {
+  color: #FFE0B5;
+  font-size: 2.5rem;
+  margin: 0;
+  font-family: 'Georgia', serif;
+}
+
+.subtitle {
+  color: #FFE0B5;
+  font-style: italic;
+  font-size: 1.1rem;
+  font-family: 'Georgia', serif;
+}
+
+/* navigation */
+.nav {
+  text-align: center;
+  font-family: Georgia ;
+  font-weight: bold;
+  font-size: 20px;
+}
+.nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 2rem;
+}
+
+.nav li {
+  margin: 0 10px;
+}
+
+.nav a {
+  color: #FFE0B5;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 8px 12px;
+  transition: 0.3s ease-in-out;
+  font-family: 'Georgia', serif;
+}
+
+.nav a:hover {
+  background-color: beige;
+  color: rgb(7, 21, 21);
+  border-radius: 5px;
+}
+
+
+/* blog and comment */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #543310;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  
+}
+
+
+/* ========== Hero Image (Optional) ========== */
+.image-container {
+  position: relative;
+  width: 100%;
+  text-align: center;
+}
+
+.image-container img {
+  width: 98%;
+  height: 680px;
+  padding: 10px;
+  margin: 10px;
+  display: block;
+}
+
+.text-overlay {
+  position: absolute;
+  text-align: center;
+  padding: 5px;
+  top: 10%;
+  left: 78%;
+  transform: translateX(-50%);
+  color: #FFE0B5;
+  font-size: 25px;
+}
+
+/* ========== Blog Layout ========== */
+.blog-container {
+  margin: auto;
+  padding: 20px;
+  /* margin-left: 100px; */
+}
+
+.blog-post {
+  background: #fff3e0;
+  margin-bottom: 40px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #e0cfc2;
+}
+
+.blog-post h2 {
+  font-family: Brandon Grotesque Bold;
+  margin-top: 0;
+  margin-left: 50px;
+  color: #6d4c41;
+  font-size: 60px;
+}
+
+.p1{
+  font-family: Brandon Grotesque Regular;
+  margin-left: 50px;
+  font-size: 30px;
+}
+
+.date {
+  font-size: 0.9em;
+  color: #8d6e63;
+}
+
+.blog-image {
+  width: 500px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  margin-left: 50px;
+}
+
+.content{
+  display: flex;
+}
+
+
+/* ========== Comments Section ========== */
+.comments {
+  margin-top: 20px;
+}
+
+.comment-form input,
+.comment-form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #d7ccc8;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+.comment-form button {
+  background-color: #6d4c41;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.comment-section p {
+  background-color: #ffe0b2;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+
+/* ========== Card Section (Section) ========== */
+.section {
+  margin: 10px;
+  padding: 50px 30px;
+  text-align: center;
+  background: linear-gradient(to bottom, #543310, #FFE0B5, #543310);
+}
+
+.section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #FFE0B5;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  border: 5px solid white;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.8);
+  transition: transform 0.36s ease;
+}
+
+.card:hover img {
+  transform: scale(1.2);
+}
+
+.card .label {
+  position: absolute;
+  bottom: 3%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #FFE0B5;
+  font-size: 1.5rem;
+  font-weight: bold;
+  background-color: rgba(12, 5, 1, 0.4);
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+/* ========== Dots (Pagination) ========== */
+.dots {
+  margin-top: 30px;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 4px;
+  background-color: #0a0a0a;
+  border-radius: 50%;
+}
+
+/* ========== Gallery Section (Section1) ========== */
+.section1 {
+  padding: 50px 30px;
+  text-align: center;
+  background: linear-gradient(to bottom, #FFE0B5, #543310);
+}
+
+.section1 h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #543310;
+}
+
+.image-gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.image-gallery h2 {
+  text-align: center;
+  color: #543310;
+}
+
+.card1 {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  border: 5px solid white;
+}
+
+.card1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease-in-out;
+}
+
+.card1:hover img {
+  transform: scale(1.2);
+}
+
+.card1 .label {
+  position: absolute;
+  bottom: 2%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: rgba(12, 5, 1, 0.4);
+  padding: 10px 20px;
+  border-radius: 5px;
+  align-items: center;
+}
+
+/* ========== Buttons ========== */
+button {
+  background-color: #FFE0B5;
+  color: #543310;
+  border: none;
+  font-size: large;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+
+/* Footer */
+.footer {
+  background-color: #543310;
+  color: #FFE0B5;
+  padding: 40px 20px 20px;
+  font-family: Georgia, serif;
+
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  text-align: left;
+}
+
+.footer-logo p {
+  font-size: 35px;
+  font-weight: bold;
+  margin: 10px 0 0;
+}
+
+
+.footer-links h3,
+.footer-contact h3 {
+  margin-bottom: 10px;
+  color: #FFE0B5;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #FFE0B5;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #FFE0B5;
+  padding-top: 10px;
+}
+
+.social-media-list {
+  list-style: none;
+  padding: 0;
+  margin: 0; 
+}  
+
+.social-media-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  color: #FFE0B5;
+  font-size: 16px;
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+}

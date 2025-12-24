@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="/static/css/form.css" />
+</head>
+
+<body>
+
+<div class="container">
+  <!-- Decorative Icons -->
+  <img src="/static/image/cup_img-Photoroom.png" alt="Coffee Icon" class="icon" id="img1" />
+  <img src="/static/image/cupping.png" alt="Bean Icon" class="icon" id="img2"/>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>
+    Drift & Sip
+    </h1>
+  </div>
+
+  <!-- Registration Form -->
+  <div class="login-box">
+    <h2>Register</h2>
+    <form id="loginForm" action="{{ url_for('reg') }}" method="post">
+      
+      <label for="uname">Full Name:</label><br>
+      <input type="text" id="uname" name="uname" placeholder="Enter your name" required><br>
+      
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+      
+      <label for="upass">Password:</label><br>
+      <input type="password" id="upass" name="upass" placeholder="Enter your password" required><br>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <!-- Footer Links -->
+  <div class="footer">
+    <a href="#">Forgot Password?</a> |
+    <a href="#">Sign Up</a>
+  </div>
+
+  <!-- Decorative Images -->
+  <img src="/static/image/beet.png" alt="Plant Icon" class="decor decor-left" />
+  <img src="/static/image/been.png" alt="Chair Icon" class="decor decor-right" />
+</div>
+
+<script>
+  document.getElementById("loginForm").addEventListener("submit", function (e) {
+    const password = document.getElementById("upass").value;
+    const confirmPassword = document.getElementById("confirmPassword").value;
+
+    if (password !== confirmPassword) {
+      e.preventDefault();
+      alert("Passwords do not match!");
+    }
+  });
+</script>
+
+</body>
+</html>

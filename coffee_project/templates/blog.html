@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IMAJI Coffee Blog</title>
+  <link rel="stylesheet" href="/static/css/blog.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    /* Temporary image styling in case external CSS isn't loaded */
+    .blog-image {
+      width: 200;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+        <div class="logo">
+            <img src="/static/image/logo.png" alt="coffee logo">
+        </div>
+        <div class="text">
+          <h1>Drift & Sip</h1>
+            <span class="subtitle">Sip , Savor , Love</span>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="Community.html">Community</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+<div id="path" >
+  <button></button><a href="/blog" class="btn">blog</a></button>
+  <button><a href="/comment" class="btn">comment</a></button>
+</div>
+
+  <!-- Blog Content -->
+   
+  <main class="blog-container">
+
+    <!-- Blog Post 1 -->
+    <article class="blog-post">
+      <div class="content">
+      
+      <img src="https://media.istockphoto.com/id/2164233151/photo/high-angle-view-of-coffee-cup-on-wooden-table-in-cafe.webp?a=1&b=1&s=612x612&w=0&k=20&c=Yq2yAqx0T2hvl_sigc_5PxAqGosyNeIlP5g0gw9WZZg=" alt="Pour Over Coffee" class="blog-image">
+      <div>
+      <h2>Latte Coffee: A Perfect Balance of Espresso and Steamed Milk</h2>
+      
+      <p class="p1">In the world of coffee, few beverages can match the comforting and indulgent experience of a well-crafted latte. With its harmonious blend of rich espresso and velvety steamed milk, the latte has become a beloved favorite among coffee enthusiasts worldwide. From its origins in Italy to its modern iterations available in cafes and latte coffee cans, this iconic drink continues to captivate palates and offer a perfect balance of flavor and texture.</p>
+    </div>
+  </div>
+  <p class="date" style="float:right ;">Posted on April 20, 2025</p>
+  <section class="comments">
+        <h3>Comments</h3>
+        <form class="comment-form">
+          <input type="text" placeholder="Your Name" required />
+          <textarea placeholder="Leave a comment..." required></textarea>
+          <button type="submit">Post Comment</button>
+        </form>
+        <div class="comment-section"></div>
+      </section>
+    </article>
+
+    <!-- Blog Post 2 -->
+    <article class="blog-post">
+      <div class="content">
+      
+      <img src="https://bluetokaicoffee.com/cdn/shop/articles/1_1_3160aabe-f9dd-4bc0-8e7d-d9ef61c90d75.jpg?v=1672468766&width=720" alt="Coffee Beans Sourcing" class="blog-image">
+      <div>
+      <h2>Kick starting the Indian specialty coffee scene, one sip at a time: Celebrating 10 years of Blue Tokai Coffee Roasters</h2>
+      
+      <p class="p1">2013 was definitely one of the most special years of our lives - the year we launched Blue Tokai Coffee Roasters. It’s been 10 years since, and it still feels so fresh!</p>
+      <p class="p1">We’ve recounted the years preceding Blue Tokai’s launch several times in our conversations, always left feeling humbled by how far we’ve come. In the early 2010s, despite being one of the world’s largest coffee producers, India reserved its specialty Arabica mainly for export, leaving lower-grade commodity coffee as the only option for coffee-drinkers in the country. The need to have good coffee ourselves and simultaneously address the huge market gap, we decided to change things around and launch India’s first specialty coffee company. That year not many believed that Indian specialty coffee would be an industry to watch out for, but after a decade it has proven to be a thriving industry - one that is attracting attention of coffee drinkers globally.</p>
+
+    </div>
+    </div>
+    <p class="date" style="float:right ;">Posted on April 15, 2025</p>
+      <section class="comments">
+        <h3>Comments</h3>
+        <form class="comment-form">
+          <input type="text" placeholder="Your Name" required />
+          <textarea placeholder="Leave a comment..." required></textarea>
+          <button type="submit">Post Comment</button>
+        </form>
+        <div class="comment-section"></div>
+      </section>
+    </article>
+
+    <!-- More blog posts can be added here -->
+
+  </main>
+
+   <!--Footer-->
+   <footer class="footer">
+    <div class="footer-container">
+      
+      <div class="footer-logo">
+        <img src="/static/image/logo.png" alt="Drift & Sip Logo" style="width: 180px ;">
+        <p>Drift & Sip Cafe</p>
+      </div>
+  
+      <div class="footer-links">
+        <h3>Follow us on social media</h3>
+        <ul class="social-media-list">
+          <li>
+            <img src="/static/image/social.png" alt="Instagram" class="social-icon">
+            Instagram
+          </li>
+          <li>
+            <img src="/static/image/facebook.png" alt="Facebook" class="social-icon">
+            Facebook
+          </li>
+          <li>
+            <img src="/static/image/twitter.png" alt="Twitter" class="social-icon">
+            Twitter
+          </li>
+        </ul>
+      </div>
+  
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p>Email: info@driftandsip.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Location: Coffee Street, Barista Lane, India</p>
+      </div>
+  
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; 2025 Drift & Sip. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="/static/js/blog.js"></script>
+</body>
+</html>
